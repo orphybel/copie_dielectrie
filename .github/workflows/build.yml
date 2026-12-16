@@ -32,6 +32,7 @@ jobs:
         with:
           name: copie_dielectrie_gui
           path: dist/copie_dielectrie_gui.exe
+          retention-days: 7
 
       - name: Joindre l'exe à la release
         if: github.event_name == 'release'
